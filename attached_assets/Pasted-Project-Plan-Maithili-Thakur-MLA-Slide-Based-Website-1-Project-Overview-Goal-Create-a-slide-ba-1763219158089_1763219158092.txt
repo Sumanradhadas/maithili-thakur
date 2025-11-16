@@ -1,0 +1,130 @@
+Project Plan: Maithili Thakur MLA Slide-Based Website
+1. Project Overview
+Goal:
+Create a slide-based, full-screen, static PHP website to showcase Maithili Thakur’s political journey, campaign, manifesto, professional life, and constituency.
+Key Features:
+•	Multi-language: Hindi (default), English, and Maithili/Bihar local language
+•	Slide-based navigation (like PowerPoint / full-screen carousel)
+•	Sections include manifesto, agenda, professional life, constituency, social media links, BJP links, top leaders links
+•	Credits included (web developer & sources)
+•	Fully responsive
+Technology Stack:
+•	PHP: for header/footer includes and language template loading
+•	HTML5, CSS3: structure and styling
+•	JavaScript / jQuery / Swiper.js or fullPage.js: for full-page slide navigation
+•	Assets: images, videos, logos
+________________________________________
+2. Target Audience
+•	Constituents of her region
+•	Media & voters
+•	Political enthusiasts
+•	General public
+________________________________________
+3. Website Structure (Slide-Based Layout)
+Slide 1: Landing / Home Slide
+•	Hero image/video of Maithili Thakur
+•	Welcome text: “Youngest MLA of [Constituency Name]”
+•	Language selection buttons (Hindi / English / Maithili)
+Slide 2: About Maithili Thakur
+•	Professional life and career highlights
+•	Musical and public profile
+•	Vision and personal introduction
+Slide 3: Campaign Journey
+•	Timeline of campaign events
+•	Photos from rallies and public interactions
+•	Achievements during campaign
+Slide 4: Manifesto & Agenda
+•	Key promises and election agenda
+•	Development plans for constituency
+•	Social initiatives
+Slide 5: Constituency Profile
+•	Overview of constituency (demographics, map)
+•	Ongoing or planned projects
+•	Local highlights and success stories
+Slide 6: Party & Leaders
+•	BJP party symbol prominently
+•	Links to top leaders’ official sites
+•	Official party initiatives
+Slide 7: Social Media & Credits
+•	Official social media links: Facebook, Twitter/X, Instagram, YouTube
+•	Credits: Website developed by [Your Name / Company]
+•	Optional: hidden or footer credit page
+Slide 8: Gallery / Media (Optional)
+•	Photos & videos of campaign, rallies, constituency visits
+•	Carousel or grid layout
+________________________________________
+4. Multi-Language Implementation
+•	Default language: Hindi
+•	Other languages: English and Maithili
+•	Implementation Approach:
+1.	Create separate language files, e.g., lang_hindi.php, lang_english.php, lang_maithili.php
+2.	Store all text content in these files as variables
+3.	Use a query parameter or cookie to determine selected language
+4.	Load language file dynamically in all pages/slides via PHP include()
+Example (simplified):
+<?php
+$lang = 'hindi'; // default
+if(isset($_GET['lang'])){
+  $lang = $_GET['lang']; // english or maithili
+}
+include("lang_$lang.php");
+?>
+<h1><?php echo $about_title; ?></h1>
+<p><?php echo $about_text; ?></p>
+________________________________________
+5. Slide Navigation
+•	Use fullPage.js or Swiper.js for full-screen slide effect
+•	Navigation:
+o	Scroll / swipe between slides
+o	Optional left/right arrows or dots for slide selection
+•	Each slide has full-screen background images and overlay text
+________________________________________
+6. Functional Requirements
+1.	Static PHP pages with header/footer include
+2.	Multi-language support with dynamic text loading
+3.	Slide-based full-page design
+4.	Responsive on desktop, tablet, mobile
+5.	Links to BJP top leaders’ websites
+6.	Social media icons with links
+7.	Credits section visible on slide 7 or footer
+________________________________________
+7. Media & Assets
+•	Campaign images, rally photos, constituency images
+•	Video clips (if available)
+•	BJP official logos & symbols
+•	Social media icons
+________________________________________
+8. Timeline Overview
+Phase	Tasks	Duration
+Phase 1: Design & Layout Planning	Wireframes, slide design, color theme	2–3 days
+Phase 2: Multi-language Setup	Language files, PHP includes	1–2 days
+Phase 3: Slide Development	Implement each slide with images, text	4–5 days
+Phase 4: Slide Navigation & Animations	Integrate fullPage.js / Swiper.js, arrows/dots navigation	2 days
+Phase 5: Styling & Responsiveness	CSS, mobile optimization	2–3 days
+Phase 6: Testing & Deployment	Multi-browser, multi-device, language switching	1–2 days
+________________________________________
+9. Maithili Thakur Key Details (to Include)
+Biography / Professional Life:
+•	Born: [Date & Place]
+•	Profession: Singer, public figure
+•	Political Career: Youngest MLA elected from [Constituency Name]
+•	Vision: Focus on youth, education, development, cultural promotion
+Campaign Highlights:
+•	Major events, rallies, voter engagement
+•	Key promises & manifesto points
+•	Achievements during campaign
+Constituency Information:
+•	District and constituency details
+•	Local development initiatives
+Party Links / Top Leaders:
+•	BJP symbol prominently displayed
+•	Links to: PM Modi, JP Nadda, other relevant leaders
+Social Media Links:
+•	Facebook / Instagram / X / YouTube
+Credits:
+•	Website designed & developed by [Your Name / Team]
+________________________________________
+✅ Summary
+This will be a full-screen, static, multi-language, slide-based showcase website, like a digital presentation of Maithili Thakur’s journey and campaign, fully responsive and easy to navigate.
+Search all related details about her , image links/impression or anything related to her which needs on website respectively to search on web
+

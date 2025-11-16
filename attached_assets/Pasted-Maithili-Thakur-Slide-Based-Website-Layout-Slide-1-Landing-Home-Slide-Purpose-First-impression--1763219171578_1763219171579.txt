@@ -1,0 +1,162 @@
+Maithili Thakur Slide-Based Website Layout
+Slide 1: Landing / Home Slide
+
+Purpose: First impression, hero section, language selection
+Layout:
+
+Full-screen background image/video of Maithili Thakur
+
+Overlay text (centered, bold):
+
+“Youngest MLA of [Constituency Name]”
+
+“Welcome to the official website”
+
+Language selection buttons (top-right or center overlay):
+
+Hindi (default), English, Maithili
+
+Optional: scroll arrow icon at bottom to indicate “next slide”
+
+Slide 2: About Maithili Thakur
+
+Purpose: Introduce her professional life and vision
+Layout:
+
+Split screen or centered text box
+
+Left side: professional photo
+
+Right side: text (dynamically loaded from language files)
+
+Title: “About Maithili Thakur”
+
+Text: Biography, musical career, political journey, personal vision
+
+Optional animation: fade-in text as slide opens
+
+Slide 3: Campaign Journey
+
+Purpose: Show timeline & campaign highlights
+Layout:
+
+Full-width horizontal timeline or vertical timeline
+
+Each timeline point:
+
+Date
+
+Event title
+
+Photo thumbnail
+
+Short description
+
+Optional: clickable points for image/video popups
+
+Background: faded rally photo for depth
+
+Slide 4: Manifesto & Agenda
+
+Purpose: Present election promises & agenda
+Layout:
+
+Full-screen cards / blocks with manifesto points
+
+Example: 3–4 key promises per row
+
+Each block: icon or small image + title + short description
+
+Side or top: “BJP Symbol” for branding
+
+Optional: animated entrance of each point (slide/fade)
+
+Slide 5: Constituency Profile
+
+Purpose: Show her constituency & development plans
+Layout:
+
+Left: static map of constituency
+
+Right: list of development initiatives & local highlights
+
+Photos of constituency visits in small gallery carousel
+
+Optional: color-coded “planned” vs “ongoing” project indicators
+
+Slide 6: Party & Leaders
+
+Purpose: Show BJP branding and top leader links
+Layout:
+
+Top: large BJP party symbol/logo
+
+Below: links to top leaders’ official sites (PM Modi, JP Nadda, etc.)
+
+Small cards with leader photo + name + clickable link
+
+Optional: scrolling ticker of party slogans / achievements
+
+Slide 7: Social Media & Credits
+
+Purpose: Connect audience & give website credits
+Layout:
+
+Social media icons: Facebook, Instagram, X, YouTube
+
+Centered credits text:
+
+“Website developed by [Your Name / Company]”
+
+Optional: hidden page link for detailed credits/resources
+
+Background: subtle gradient or image
+
+Slide 8: Gallery / Media (Optional Extra Slide)
+
+Purpose: Showcase campaign and public engagement
+Layout:
+
+Full-screen carousel or grid gallery
+
+Images/videos of rallies, meetings, public events
+
+Optional: lightbox effect on click to enlarge media
+
+Slide Navigation Features
+
+Scrolling: Mouse scroll / touch swipe for moving between slides
+
+Navigation Arrows: Left / Right or up/down arrows
+
+Dots or Progress Bar: Indicating slide position
+
+Smooth transitions: Fade, slide, or zoom effect
+
+Auto-load language content based on default (Hindi) or selected language
+
+Slide Design Notes
+
+Consistent header/footer across slides via PHP includes (logo, menu, language selection)
+
+Each slide full-screen height (100vh)
+
+Text: readable contrast (white text on dark overlays or dark text on light images)
+
+Fonts: clean, modern, legible in all languages (Hindi: Noto Sans Devanagari, Maithili: Noto Sans Maithili, English: Open Sans / Roboto)
+
+Color Scheme: party colors (saffron, white, green accents)
+
+Assets & Media Plan
+
+Hero images: campaign / official portraits
+
+Timeline photos: campaign events
+
+Map of constituency
+
+BJP logo & top leader photos
+
+Icons for manifesto points and social media
+
+Videos: short clips of speeches/events
